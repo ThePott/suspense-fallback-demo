@@ -18,14 +18,14 @@ const router = createBrowserRouter([
   {
     path: "/",
     element:
-      <Suspense fallback={<h1>메인 페이지 로딩 중...</h1>}>
+      <Suspense key="main-page" fallback={<h1>메인 페이지 로딩 중...</h1>}>
         <MainPage />
       </Suspense>
   },
   {
     path: "/detail",
     element:
-      <Suspense fallback={<h1>디테일 페이지 로딩 중...</h1>}>
+      <Suspense key="detail-page" fallback={<h1>디테일 페이지 로딩 중...</h1>}>
         <DetailPage />
       </Suspense>
   }
